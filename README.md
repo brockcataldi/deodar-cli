@@ -13,13 +13,13 @@ A powerful command-line tool for building and managing WordPress blocks with Adv
 ## Installation _(In Process)_
 
 ```bash
-npm install -g deodar-cli
+pnpm add -g deodar-cli
 ```
 
-Or use it directly with npx:
+Or use it directly with `pnpm dlx`:
 
 ```bash
-npx deodar-cli [command]
+pnpm dlx deodar-cli [command]
 ```
 
 ## Prerequisites

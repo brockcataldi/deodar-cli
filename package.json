@@ -18,8 +18,8 @@
 		"build": "tsc",
 		"watch": "tsc --watch",
 		"dev": "ts-node src/index.ts",
-		"lint": "npx eslint src/",
-		"format": "npx prettier . --write",
+		"lint": "eslint src/",
+		"format": "prettier . --write",
 		"test": "vitest",
 		"test:run": "vitest run",
 		"test:coverage": "vitest run --coverage"
@@ -38,6 +38,7 @@
 	],
 	"author": "Brock Cataldi",
 	"license": "GPL-2.0-or-later",
+	"packageManager": "pnpm@10.25.0",
 	"engines": {
 		"node": ">=18.0.0"
 	},

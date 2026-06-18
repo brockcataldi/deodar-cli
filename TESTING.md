@@ -19,41 +19,41 @@ We use **Vitest** as our testing framework, which provides:
 First, install the testing dependencies:
 
 ```bash
-npm install
+pnpm install
 ```
 
 ### Run All Tests
 
 ```bash
-npm test
+pnpm test
 ```
 
 ### Run Tests Once (CI Mode)
 
 ```bash
-npm run test:run
+pnpm test:run
 ```
 
 ### Run Tests with Coverage
 
 ```bash
-npm run test:coverage
+pnpm test:coverage
 ```
 
 ### Run Tests with UI (Interactive)
 
 ```bash
-npm run test:ui
+pnpm test:ui
 ```
 
 ### Run Specific Test Files
 
 ```bash
 # Run only file-system tests
-npm test src/functions/__tests__/file-system.test.ts
+pnpm test src/functions/__tests__/file-system.test.ts
 
 # Run only build tests
-npm test src/functions/__tests__/build.test.ts
+pnpm test src/functions/__tests__/build.test.ts
 ```
 
 ## Test Structure
@@ -253,19 +253,19 @@ Tests run automatically on:
 ### Run Tests in Watch Mode
 
 ```bash
-npm test -- --watch
+pnpm test -- --watch
 ```
 
 ### Run Tests with Verbose Output
 
 ```bash
-npm test -- --reporter=verbose
+pnpm test -- --reporter=verbose
 ```
 
 ### Debug Specific Test
 
 ```bash
-npm test -- --run src/functions/__tests__/file-system.test.ts
+pnpm test -- --run src/functions/__tests__/file-system.test.ts
 ```
 
 ## Common Issues
